@@ -1,0 +1,7 @@
+---
+- hosts: all
+  tasks:
+    - name: Deploy App
+      copy:
+        src: app.py
+        dest: /opt/app/app.py
